@@ -27,24 +27,15 @@ If you prefer not to hard code the path to the forest data directory you can spe
   "enabled": true,
   "database": "%%FOREST_DATABASE%%",
   "host": "%%FOREST_HOST%%",
-  "data-directory": "%%CUSTOM_FOREST_DIR_PATH%%"
+  "data-directory": "%%mlCustomForestDirPath%%"
 }
 ```
 
 ### Using Properties files
-Then in your build.gradle file you can tell ml-gradle to replace that token like so:
 
-```groovy
-ext {
-  mlAppConfig {
-    customTokens.put("%%CUSTOM_FOREST_DIR_PATH%%", customForestDirPath)
-  }
-}
-```
-
-Finally you can specify the "customForestDirPath" variable in your gradle.properties like so:
+Finally you can specify the "mlCustomForestDirPath" variable in your gradle.properties like so:
 ```properties
-customForestDirPath=/my/custom/path
+mlCustomForestDirPath=/my/custom/path
 ```
 
 ### Using Environment Variables
