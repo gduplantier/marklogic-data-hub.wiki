@@ -7,4 +7,4 @@ Your property must have "ml" as a prefix in order to automatically be added to t
 mlMyProperty=myValue
 ```
 
-Read the [wiki page on customizing forest data paths](https://github.com/marklogic/marklogic-data-hub/wiki/Customizing-Forest-Configurations).
+Read the [wiki page on customizing forest data paths](https://github.com/marklogic/marklogic-data-hub/wiki/Customizing-Forest-Configurations) for an example.
