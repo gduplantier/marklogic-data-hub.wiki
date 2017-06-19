@@ -37,6 +37,7 @@ Finally you can specify the "mlCustomForestDirPath" variable in your gradle.prop
 ```properties
 mlCustomForestDirPath=/my/custom/path
 ```
+See [Creating environment properties](https://github.com/gduplantier/marklogic-data-hub/wiki/Creating-Gradle-environment-properties) for more.
 
 ### Using Environment Variables
 If you prefer to use environment variables you can alter your build.gradle to read like so:
@@ -44,7 +45,7 @@ If you prefer to use environment variables you can alter your build.gradle to re
 ```groovy
 ext {
   mlAppConfig {
-    customTokens.put("%%CUSTOM_FOREST_DIR_PATH%%", System.getenv('CUSTOM_FOREST_DIR_PATH'))
+    customTokens.put("%%mlCustomForestDirPath%%", System.getenv('CUSTOM_FOREST_DIR_PATH'))
   }
 }
 ```
